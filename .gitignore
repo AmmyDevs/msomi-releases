@@ -1,0 +1,14 @@
+# Distribution repositories must not contain source builds or signing material.
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+key.properties
+.env
+.env.*
+dist/
+build/
+tmp/
